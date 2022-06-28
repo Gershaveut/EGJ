@@ -1,0 +1,67 @@
+package ru.gappro.egj.entity;
+
+public abstract class Entity {
+    protected String name;
+    protected int health;
+    protected int mana;
+    protected int maxHealth;
+    protected int maxMana;
+    protected Specifications specifications;
+
+    public Entity(String name, int maxHealth, int maxMana, Specifications specifications) {
+        this.name = name;
+        this.maxHealth = maxHealth;
+        this.maxMana = maxMana;
+        this.health = maxHealth;
+        this.mana = maxMana;
+        this.specifications = specifications;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getHealth() {
+        return health;
+    }
+
+    public int getMana() {
+        return mana;
+    }
+
+    public void removeHealth(int health) {
+        this.health -= health;
+    }
+
+    public void removeMana(int mana) {
+        this.mana -= mana;
+    }
+
+    public void addHealth(int health) {
+        if ((maxHealth - this.health) >= health) {
+            this.health += health;
+        } else {
+            this.health = maxHealth;
+        }
+    }
+
+    public void addMana(int mana) {
+        if ((maxMana - this.mana) >= mana) {
+            this.mana += mana;
+        } else {
+            this.mana = maxMana;
+        }
+    }
+
+    public void setHealth(int setHealth) {
+        this.health = Math.min(setHealth, maxHealth);
+    }
+
+    public void setMana(int setMana) {
+        this.mana = Math.min(setMana, maxMana);
+    }
+
+    public void setSpecifications(Specifications specifications) {
+        this.specifications = specifications;
+    }
+}
