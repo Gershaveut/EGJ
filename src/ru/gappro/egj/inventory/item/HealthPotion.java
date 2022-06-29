@@ -3,11 +3,12 @@ package ru.gappro.egj.inventory.item;
 import ru.gappro.egj.entity.Entity;
 
 public class HealthPotion extends Item {
-    public HealthPotion(Entity entity) {
-        super("Зелье лечения", (() -> {
-            entity.addHealth(10);
-        }), entity);
+    public HealthPotion() {
+        super("Зелье лечения");
     }
 
-
+    @Override
+    public void use(Entity entity) {
+        entity.addHealth(10);
+    }
 }

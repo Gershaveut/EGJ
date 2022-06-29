@@ -1,39 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="5da95807-5f6f-40fd-ad96-53568dbe1bbd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/EGJ.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Specifications.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/Inventory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/HealthPotion.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/Item.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/ManaPotion.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Battle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Class.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Clear.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Color.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Enemy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Equipment.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Game.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Inventory.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/LegacyGame.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Locations.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Player.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Randomaizer.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Specifications.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUi.form" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/test.form" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/test.java" afterDir="false" />
+    <list default="true" id="5da95807-5f6f-40fd-ad96-53568dbe1bbd" name="Changes" comment="Initial commit">
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/javassist.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/reflections_0_10_2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_api_1_7_9.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_simple_1_7_9.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameStep.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/TypeStep.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EGJ.iml" beforeDir="false" afterPath="$PROJECT_DIR$/EGJ.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Specifications.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Specifications.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/Inventory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/HealthPotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/HealthPotion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/Item.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/Item.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/ManaPotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/ManaPotion.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,8 +27,10 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
+        <option value="AnnotationType" />
         <option value="Class" />
+        <option value="Interface" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
@@ -67,7 +53,11 @@
     "ASKED_ADD_EXTERNAL_FILES": "true",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true"
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "last_opened_file_path": "C:/Users/vova1/Downloads/slf4j-simple-1.7.9.jar",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
   }
 }]]></component>
   <component name="RunManager">
@@ -99,6 +89,14 @@
       <option name="presentableId" value="Default" />
       <updated>1656437538587</updated>
     </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <created>1656447657113</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1656447657113</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -114,5 +112,27 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="Initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.NoClassDefFoundError" package="java.lang" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java</url>
+          <line>35</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java</url>
+          <line>38</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

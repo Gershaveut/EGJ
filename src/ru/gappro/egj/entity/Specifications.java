@@ -2,12 +2,12 @@ package ru.gappro.egj.entity;
 
 public class Specifications {
     protected int level;
-    protected byte power;
-    protected byte protection;
-    protected byte concentration;
-    protected byte luck;
+    protected int power;
+    protected int protection;
+    protected int concentration;
+    protected int luck;
 
-    public Specifications(byte power, byte protection, byte concentration, byte luck) {
+    public Specifications(int power, int protection, int concentration, int luck) {
         this.power = power;
         this.protection = protection;
         this.concentration = concentration;
@@ -20,19 +20,19 @@ public class Specifications {
         return level;
     }
 
-    public byte getPower() {
+    public int getPower() {
         return power;
     }
 
-    public byte getProtection() {
+    public int getProtection() {
         return protection;
     }
 
-    public byte getConcentration() {
+    public int getConcentration() {
         return concentration;
     }
 
-    public byte getLuck() {
+    public int getLuck() {
         return luck;
     }
 
