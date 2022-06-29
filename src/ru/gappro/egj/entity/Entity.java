@@ -21,12 +21,24 @@ public abstract class Entity {
         return name;
     }
 
+    public Specifications getSpecifications() {
+        return specifications;
+    }
+
     public int getHealth() {
         return health;
     }
 
     public int getMana() {
         return mana;
+    }
+
+    public int getMaxHealth() {
+        return maxHealth;
+    }
+
+    public int getMaxMana() {
+        return maxMana;
     }
 
     public void removeHealth(int health) {

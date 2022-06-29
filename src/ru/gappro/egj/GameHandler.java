@@ -1,25 +1,21 @@
 package ru.gappro.egj;
 
-import javassist.compiler.ast.Member;
-import org.reflections.scanners.SubTypesScanner;
 import org.reflections.util.ConfigurationBuilder;
-import org.reflections.util.FilterBuilder;
+import ru.gappro.egj.entity.Entity;
 import ru.gappro.egj.entity.PlayerEntity;
-import ru.gappro.egj.entity.Specifications;
 import org.reflections.Reflections;
 
-import java.lang.annotation.Annotation;
 import java.lang.reflect.Method;
-import java.util.List;
 import java.util.Set;
 
 import static org.reflections.scanners.Scanners.*;
 
 public class GameHandler {
-    public static PlayerEntity player_entity;
+    public static PlayerEntity playerEntity;
+    public static Entity сurrentEntity;
 
-    public static void startGame(String name, Specifications specifications) {
-        player_entity = new PlayerEntity(name, specifications);
+    public static void startGame(PlayerEntity playerEntity) {
+        GameHandler.playerEntity = playerEntity;
         step();
     }
 
@@ -33,9 +29,9 @@ public class GameHandler {
             for (Method method : stepMethod) {
                 switch (method.getAnnotation(GameStep.class).value()) {
                     case STEP ->
-                        method.invoke(null);
+                        method.invoke(method.getClass());
                     case BATTLE ->
-                        method.invoke(method.getClass(), player_entity);
+                        method.invoke(method.getClass(), playerEntity);
                 }
             }
         } catch (Exception e) {

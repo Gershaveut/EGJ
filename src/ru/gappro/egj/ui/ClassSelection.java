@@ -3,8 +3,10 @@ package ru.gappro.egj.ui;
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
+import java.util.Objects;
 
 import ru.gappro.egj.GameHandler;
+import ru.gappro.egj.entity.PlayerEntity;
 import ru.gappro.egj.entity.Specifications;
 
 public class ClassSelection extends JDialog {
@@ -20,11 +22,12 @@ public class ClassSelection extends JDialog {
             { "Здоровье" , null },
             { "Мана"  , null },
             { "Сила", null },
-            { "Защита"  , null },
+            { "Сопротивление"  , null },
             { "Концитрация"  , null },
             { "Удача"  , null }};
     private final Specifications warrior = new Specifications(8,5,6,4,3,4);
     private final Specifications mage = new Specifications(7,6,3,4,5,5);
+    private String playerName = "Игрок";
 
     public ClassSelection(String title) {
         super((Frame) null, title);
@@ -71,7 +74,10 @@ public class ClassSelection extends JDialog {
     }
 
     private void onOK() {
-        GameHandler.startGame(textField1.getText(), getSpecifications());
+        if (!Objects.equals(textField1.getText().trim(), "")) {
+            playerName = textField1.getText().trim();
+        }
+        GameHandler.startGame(new PlayerEntity(playerName, getSpecifications()));
         dispose();
     }
 
