@@ -8,13 +8,13 @@ public abstract class Entity {
     protected int maxMana;
     protected Specifications specifications;
 
-    public Entity(String name, int maxHealth, int maxMana, Specifications specifications) {
+    public Entity(String name, Specifications specifications) {
         this.name = name;
-        this.maxHealth = maxHealth;
-        this.maxMana = maxMana;
+        this.specifications = specifications;
+        this.maxHealth = specifications.getHealthPower() * 10;
+        this.maxMana = specifications.getManaPower() * 10;
         this.health = maxHealth;
         this.mana = maxMana;
-        this.specifications = specifications;
     }
 
     public String getName() {

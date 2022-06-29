@@ -1,23 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="5da95807-5f6f-40fd-ad96-53568dbe1bbd" name="Changes" comment="Initial commit">
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/javassist.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/reflections_0_10_2.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_api_1_7_9.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_simple_1_7_9.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameStep.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/TypeStep.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/javassist_3_28_0_GA.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/javassist_3_28_0_GA_javadoc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/javassist_3_28_0_GA_sources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/jsr305_3_0_2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/jsr305_3_0_2_javadoc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/jsr305_3_0_2_sources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/reflections_0_10_2_javadoc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/reflections_0_10_2_sources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_api_1_7_32.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_api_1_7_32_javadoc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_api_1_7_32_sources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/slf4j_simple.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/javassist-3.28.0-GA-javadoc.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/javassist-3.28.0-GA-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/javassist-3.28.0-GA.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/jsr305-3.0.2-javadoc.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/jsr305-3.0.2-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/jsr305-3.0.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/reflections-0.10.2-javadoc.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/reflections-0.10.2-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/reflections-0.10.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/slf4j-api-1.7.32-javadoc.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/slf4j-api-1.7.32-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/slf4j-api-1.7.32.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.form" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/javassist.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/reflections_0_10_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/reflections_0_10_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/slf4j_api_1_7_9.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/slf4j_simple_1_7_9.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/EGJ.iml" beforeDir="false" afterPath="$PROJECT_DIR$/EGJ.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Specifications.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Specifications.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/Inventory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/HealthPotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/HealthPotion.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/Item.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/Item.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/ManaPotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/ManaPotion.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,11 +76,15 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Downloaded.Files.Path.Enabled": "false",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "last_opened_file_path": "C:/Users/vova1/Downloads/slf4j-simple-1.7.9.jar",
-    "project.structure.last.edited": "Libraries",
+    "last_opened_file_path": "C:/Users/vova1/IdeaProjects/EGJ/lib/jsr305-3.0.2.jar",
+    "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2"
   }
@@ -122,16 +151,6 @@
           <properties class="java.lang.NoClassDefFoundError" package="java.lang" />
           <option name="timeStamp" value="3" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java</url>
-          <line>35</line>
-          <option name="timeStamp" value="9" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java</url>
-          <line>38</line>
-          <option name="timeStamp" value="10" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>

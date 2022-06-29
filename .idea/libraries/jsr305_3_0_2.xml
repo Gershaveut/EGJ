@@ -1,7 +1,7 @@
 <component name="libraryTable">
-  <library name="slf4j-simple-1.7.9">
+  <library name="jsr305-3.0.2">
     <CLASSES>
-      <root url="jar://$USER_HOME$/Downloads/slf4j-simple-1.7.9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/jsr305-3.0.2.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

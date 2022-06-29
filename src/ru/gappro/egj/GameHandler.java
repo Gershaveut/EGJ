@@ -18,8 +18,8 @@ import static org.reflections.scanners.Scanners.*;
 public class GameHandler {
     public static PlayerEntity player_entity;
 
-    public static void startGame() {
-        player_entity = new PlayerEntity("Игрок", 100, 50, new Specifications(5, 5, 5, 5));
+    public static void startGame(String name, Specifications specifications) {
+        player_entity = new PlayerEntity(name, specifications);
         step();
     }
 
@@ -32,12 +32,10 @@ public class GameHandler {
             Method[] stepMethod = resources.toArray(new Method[0]);
             for (Method method : stepMethod) {
                 switch (method.getAnnotation(GameStep.class).value()) {
-                    case STEP -> {
+                    case STEP ->
                         method.invoke(null);
-                    }
-                    case BATTLE -> {
-                        method.invoke(player_entity);
-                    }
+                    case BATTLE ->
+                        method.invoke(method.getClass(), player_entity);
                 }
             }
         } catch (Exception e) {

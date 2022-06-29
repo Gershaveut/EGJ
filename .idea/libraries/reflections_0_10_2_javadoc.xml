@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="reflections-0.10.2-javadoc">
+    <CLASSES />
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/lib/reflections-0.10.2-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES />
+  </library>
+</component>
