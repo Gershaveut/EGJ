@@ -3,11 +3,14 @@ package ru.gappro.egj.ui;
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
+import java.util.ArrayList;
 import java.util.Objects;
 
 import ru.gappro.egj.GameHandler;
 import ru.gappro.egj.entity.PlayerEntity;
 import ru.gappro.egj.entity.Specifications;
+import ru.gappro.egj.entity.attack.AttackType;
+import ru.gappro.egj.entity.attack.AttackTypes;
 
 public class ClassSelection extends JDialog {
     private JPanel contentPane;
@@ -24,7 +27,8 @@ public class ClassSelection extends JDialog {
             { "Сила", null },
             { "Сопротивление"  , null },
             { "Концитрация"  , null },
-            { "Удача"  , null }};
+            { "Удача"  , null },
+            { "Уровень"  , null }};
     private final Specifications warrior = new Specifications(8,5,6,4,3,4);
     private final Specifications mage = new Specifications(7,6,3,4,5,5);
     private String playerName = "Игрок";
@@ -77,7 +81,9 @@ public class ClassSelection extends JDialog {
         if (!Objects.equals(textField1.getText().trim(), "")) {
             playerName = textField1.getText().trim();
         }
-        GameHandler.startGame(new PlayerEntity(playerName, getSpecifications()));
+        ArrayList<AttackType> attackTypes = new ArrayList<>();
+        attackTypes.add(AttackTypes.usual_blow);
+        GameHandler.startGame(new PlayerEntity(playerName, getSpecifications(), attackTypes));
         dispose();
     }
 
@@ -94,6 +100,7 @@ public class ClassSelection extends JDialog {
                 array[3][1] = warrior.getProtection();
                 array[4][1] = warrior.getConcentration();
                 array[5][1] = warrior.getLuck();
+                array[6][1] = warrior.getLevel();
             }
             case (1) -> {
                 array[0][1] = mage.getHealthPower() * 10;
@@ -102,6 +109,7 @@ public class ClassSelection extends JDialog {
                 array[3][1] = mage.getProtection();
                 array[4][1] = mage.getConcentration();
                 array[5][1] = mage.getLuck();
+                array[6][1] = mage.getLevel();
             }
         }
         table1.updateUI();

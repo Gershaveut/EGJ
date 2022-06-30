@@ -1,6 +1,11 @@
 package ru.gappro.egj.entity;
 
-public abstract class Entity {
+import ru.gappro.egj.entity.attack.AttackType;
+import ru.gappro.egj.inventory.item.Item;
+
+import java.util.ArrayList;
+
+public class Entity {
     protected String name;
     protected int health;
     protected int mana;

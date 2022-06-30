@@ -10,7 +10,7 @@ public class Inventory {
 
     public static void itemLOOT(int get) {
         if (get > 30) {
-            int itemNEW = Randomaizer.random(0, 2);
+            int itemNEW = Randomizer.random(0, 2);
             item[itemNEW] += 1;
             System.out.println(Color.ANSI_YELLOW + "Вы получили: " + itemNAME[itemNEW] + Color.ANSI_RESET);
         }

@@ -2,7 +2,7 @@ package ru.gappro.egj.legacy;
 
 import java.util.Random;
 
-public class Randomaizer {
+public class Randomizer {
 
     public static int random(int min, int max) {
         Random r = new Random();

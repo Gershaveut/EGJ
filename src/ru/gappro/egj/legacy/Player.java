@@ -37,7 +37,7 @@ public class Player {
     }
 
     public static void playerLOOT() {
-        Inventory.itemLOOT(Randomaizer.random(0, 100) + Specifications.luck);
+        Inventory.itemLOOT(Randomizer.random(0, 100) + Specifications.luck);
         Inventory.money = Inventory.money + moneyNEW;
         System.out.println(Color.ANSI_YELLOW + "Вы получили: " + moneyNEW + " монет" + Color.ANSI_RESET);
     }

@@ -5,13 +5,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5da95807-5f6f-40fd-ad96-53568dbe1bbd" name="Changes" comment="Initial commit">
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entitys.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/attack/AttackType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/attack/AttackTypes.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Battle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Battle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Enemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Enemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Inventory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Player.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Player.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Randomaizer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Randomizer.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUi.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUi.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,9 +32,10 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="AnnotationType" />
-        <option value="Class" />
         <option value="Interface" />
         <option value="Enum" />
+        <option value="Class" />
+        <option value="Record" />
       </list>
     </option>
   </component>
@@ -52,7 +63,7 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/vova1/IdeaProjects/EGJ/lib/jsr305-3.0.2.jar&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/vova1/IdeaProjects/mana_mod&quot;,
     &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
@@ -72,7 +83,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LegacyGame" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="ru.gappro.egj.legacy.LegacyGame" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ru.gappro.egj.legacy.LegacyGame" />
       <module name="EGJ" />
       <extension name="coverage">
@@ -88,7 +99,7 @@
     <recent_temporary>
       <list>
         <item itemvalue="Application.EGJ" />
-        <item itemvalue="Application.LegacyGame" />
+        <item itemvalue="Application.ru.gappro.egj.legacy.LegacyGame" />
       </list>
     </recent_temporary>
   </component>

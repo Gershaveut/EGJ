@@ -90,10 +90,10 @@ public class Battle {
             status = 10;
             statusPOWER = 3;
         }
-        if (Randomaizer.random(0, 100) > status) {
+        if (Randomizer.random(0, 100) > status) {
             Enemy.enemySTATUS(statusTYPE, statusPOWER);
         }
-        if (Randomaizer.random(0, 100) > critical) {
+        if (Randomizer.random(0, 100) > critical) {
             currentDamage = (int) ((Player.damage + damage) * multiplier);
             System.out.println(Color.ANSI_RED + "Нанесёный урон: " + currentDamage + Color.ANSI_RESET);
         } else {
@@ -112,7 +112,7 @@ public class Battle {
 
     public static void battleENEMY() {
         if (Enemy.enemySPELL > 0) {
-            if (Randomaizer.random(0, 100) > 50) {
+            if (Randomizer.random(0, 100) > 50) {
                 Enemy.enemySPELL();
             } else {
                 Enemy.enemyHIT();

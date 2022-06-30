@@ -78,12 +78,12 @@ public class Game {
                 if (battleMODE) {
                     switch (location) {
                         case (1):
-                            Enemy.enemyCREATE(Randomaizer.random(1, 3));
+                            Enemy.enemyCREATE(Randomizer.random(1, 3));
                             break;
                         case (2):
-                            Enemy.enemyCREATE(Randomaizer.random(4, 7));
+                            Enemy.enemyCREATE(Randomizer.random(4, 7));
                         case (3):
-                            Enemy.enemyCREATE(Randomaizer.random(8, 11));
+                            Enemy.enemyCREATE(Randomizer.random(8, 11));
                     }
                 }
             }
