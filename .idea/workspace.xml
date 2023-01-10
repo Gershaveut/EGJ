@@ -5,23 +5,40 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5da95807-5f6f-40fd-ad96-53568dbe1bbd" name="Changes" comment="Initial commit">
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entitys.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/attack/AttackType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/attack/AttackTypes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/playerClass/PlayerClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/playerClass/PlayerClasses.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Battle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Battle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Enemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Enemy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Game.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Inventory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Player.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Player.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Randomaizer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Randomizer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/EGJ.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/EGJ.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/GameHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/GameHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/GameStep.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/GameStep.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/TypeStep.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/TypeStep.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/Entity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Entitys.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/Entitys.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/PlayerEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/PlayerEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/Specifications.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/Specifications.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/attack/AttackType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/attack/AttackType.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/entity/attack/AttackTypes.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/entity/attack/AttackTypes.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/inventory/Inventory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/HealthPotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/inventory/item/HealthPotion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/Item.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/inventory/item/Item.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/inventory/item/ManaPotion.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/inventory/item/ManaPotion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Battle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Battle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Class.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Class.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Clear.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Clear.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Color.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Color.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Enemy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Enemy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Equipment.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Equipment.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Inventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Inventory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/LegacyGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/LegacyGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Locations.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Locations.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Player.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Player.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Randomizer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Randomizer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/legacy/Specifications.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/legacy/Specifications.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/ui/ClassSelection.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/ClassSelection.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/ui/ClassSelection.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/ui/GameUI.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ru/gappro/egj/ui/GameUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ru/gershaveut/egj/ui/GameUI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,12 +81,12 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/Users/vova1/IdeaProjects/mana_mod&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.EGJ">
+  <component name="RunManager" selected="Application.ru.gershaveut.egj.EGJ">
     <configuration name="EGJ" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="ru.gappro.egj.EGJ" />
       <module name="EGJ" />
@@ -96,8 +113,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="ru.gershaveut.egj.EGJ" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ru.gershaveut.egj.EGJ" />
+      <module name="EGJ" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ru.gershaveut.egj.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.ru.gershaveut.egj.EGJ" />
         <item itemvalue="Application.EGJ" />
         <item itemvalue="Application.ru.gappro.egj.legacy.LegacyGame" />
       </list>
